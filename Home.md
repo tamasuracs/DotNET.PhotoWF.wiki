@@ -26,5 +26,10 @@ Supporting this work-flow two command line tools were created:
 
 i.e.: JPG files in the "C:\Photo\2015-03-21 Zoe cycling\best" folder get enriched with the exif tags: "Zoe" "Cycling" "Best" "2015-03-21" 
 	
+![](https://dl.dropboxusercontent.com/u/16561369/GitHub/Repos/DotNET.PhotoWF/PhotoWFExifProc_f_switch.JPG)
+
+![](https://dl.dropboxusercontent.com/u/16561369/GitHub/Repos/DotNET.PhotoWF/PhotoWFExifProc_result_tags%20populated.JPG)
 					
-or prints all the EXIF tags found beneath a folder
+or prints all the EXIF tags found beneath a folder:
+
+![](https://dl.dropboxusercontent.com/u/16561369/GitHub/Repos/DotNET.PhotoWF/PhotoWFExifProc_g_switch.JPG)
