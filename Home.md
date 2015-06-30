@@ -1,4 +1,4 @@
-Welcome to the DotNET.PhotoWF wiki!
+## Welcome to the DotNET.PhotoWF wiki!
 
 In the last couple of years my personal photographs were organized the following way:
 
